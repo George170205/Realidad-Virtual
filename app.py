@@ -13,6 +13,8 @@ from modulos.qr_generator import configurar_rutas_qr
 from modulos.calibracion_manager import configurar_calibracion
 from modulos.video_feed import gen_frames
 
+import utils.transport
+import utils.session
 # Asegurar que los directorios necesarios existen
 os.makedirs('static', exist_ok=True)
 os.makedirs('templates', exist_ok=True)
